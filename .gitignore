@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/
+
+# Next.js build output (.next-dev is the dev distDir set in next.config.ts)
+.next/
+.next-dev/
+out/
+build/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables and secrets
+.env*
+!.env.example
+*.pem
+*.key
+
+# Local JSON databases created at runtime: password hashes, login history,
+# customer enquiries. The app recreates these files when they are missing.
+/data/
+
+# Files uploaded through the admin panel
+/public/uploads/
+
+# Testing
+coverage/
+
+# Logs
+*.log
+
+# Deployment and local tooling
+.vercel/
+.supabase/
+supabase/.temp/
+supabase/.branches/
+.aistudio/
+.claude/settings.local.json
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

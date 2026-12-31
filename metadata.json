@@ -1,0 +1,6 @@
+{
+  "name": "Renown Building Designs",
+  "description": "Locally owned building design practice in South Australia with 50+ years of combined experience in custom residential homes, renovations, extensions, commercial fit-outs, and small developments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
